@@ -1,0 +1,23 @@
+{% extends 'base.html' %} {% block content %}
+
+  <div class="d-inline flex flex-column">
+    <br /><br />
+    <h1>ผลการตรวจโรคมะเร็งช่องปากพบว่า: {{result}}</h1>
+    <br />
+    <div class="mb-8 leading-relaxed">
+      <pre
+        style="
+          font-size: 30px;
+          text-align: left;
+          margin-left: 640px;
+          font-weight: bold;
+        "
+      >
+      0: ปกติไม่เป็นโรคมะเร็งช่องปาก
+      1: เป็นโรคมะเร็งช่องปาก
+      </pre>
+      <a href="{% url 'predictor' %}"><h2>Add New Data</h2></a><br /><br />
+    </div>
+  </div>
+  {% endblock %}
+</div>
